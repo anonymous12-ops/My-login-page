@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Login Page</title>
+<style>
+    * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+  }
+
+  body {
+    background-color: #6db95c;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .login-box {
+    background-color: white;
+    width: 360px;
+    padding: 45px 30px;
+    box-shadow: 0 5px 20px rgba(0,0,0,0.25);
+    text-align: center;
+  }
+
+  input {
+    width: 100%;
+    padding: 15px;
+    margin-bottom: 15px;
+    border: none;
+    outline: none;
+    background-color: #f2f2f2;
+    font-size: 14px;
+    color: #555;
+  }
+
+  input::placeholder {
+    color: #999;
+  }
+
+  button {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    background-color: #4caf50;
+    color: white;
+    font-size: 14px;
+    letter-spacing: 1px;
+    cursor: pointer;
+    text-transform: uppercase;
+  }
+
+  button:hover {
+    background-color: #43a047;
+  }
+
+  .register {
+    margin-top: 15px;
+    font-size: 13px;
+    color: #aaa;
+  }
+
+  .register a {
+    color: #4caf50;
+    text-decoration: none;
+  }
+</style>
+</head>
+<body>
+
+  <div class="login-box">
+    <form>
+      <input type="text" placeholder="username" required>
+      <input type="password" placeholder="password" required>
+      <button type="submit">Login</button>
+    </form>
+    <p class="register">Not registered? <a href="#">Create an account</a></p>
+  </div>
+
+</body>
+</html>
